@@ -1,0 +1,47 @@
+{
+  "name": "mimo-coder",
+  "version": "0.1.0",
+  "description": "A terminal coding assistant powered by Xiaomi MiMo V2.5 — chat, review, explain, and test your code from the CLI.",
+  "type": "module",
+  "bin": {
+    "mimo": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mimo",
+    "xiaomi",
+    "ai",
+    "cli",
+    "coding-assistant",
+    "llm",
+    "code-review",
+    "openai-compatible"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "marked": "^14.1.3",
+    "marked-terminal": "^7.2.1",
+    "openai": "^4.77.0",
+    "ora": "^8.1.1",
+    "prompts": "^2.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/prompts": "^2.4.9",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
